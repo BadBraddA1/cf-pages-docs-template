@@ -1,0 +1,31 @@
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/600.css';
+@import '@fontsource/dm-sans/700.css';
+
+/* Brand — edit these three accents for your site */
+:root {
+	--sl-color-accent-low: #1e2a3a;
+	--sl-color-accent: #3b82c4;
+	--sl-color-accent-high: #7eb6e8;
+	--sl-font: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+	background: color-mix(in oklab, var(--sl-color-accent) 35%, transparent);
+}
+
+.sl-markdown-content table {
+	font-size: 0.92rem;
+}
+
+.sl-markdown-content img {
+	border-radius: 0.45rem;
+	border: 1px solid var(--sl-color-hairline-shade);
+}
+
+.callout {
+	padding: 0.75rem 1rem;
+	background: var(--sl-color-bg-sidebar);
+	border-radius: 0.4rem;
+	margin: 1rem 0;
+}

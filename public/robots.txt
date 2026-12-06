@@ -1,0 +1,4 @@
+# Default for unlisted/internal docs. Remove or change this if the site should be indexed.
+
+User-agent: *
+Disallow: /

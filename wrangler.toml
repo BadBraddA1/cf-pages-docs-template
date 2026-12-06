@@ -1,0 +1,5 @@
+# Rename this project before you deploy. Do not put an account id in this file.
+# Set CLOUDFLARE_ACCOUNT_ID in your environment or in GitHub Actions secrets.
+name = "docs-site"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-06"
